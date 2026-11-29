@@ -56,8 +56,16 @@ something else. The `<form>` tag has two settings:
 For option B with Web3Forms, also add
 `<input type="hidden" name="access_key" value="YOUR-KEY">` inside the form.
 
+## Pages that must stay exactly as they are (Twilio)
+
+`privacy.html`, `sms-terms.html` and `optin.html` are registered with Twilio for the
+cobava.com SMS campaign. When this new site replaces the old one, these three files
+must stay **at the same addresses** (synsoftware.com/privacy.html and so on) and
+**unchanged**. They are kept at the top of the repository, next to where this site's
+`index.html` will go, and the footer links to all three. Do not rename, move or edit
+them until the campaign is moved to cobava.com.
+
 ## Moving to the outside server
 
-Copy the contents of this folder to the server's web folder. All links are
-relative, so nothing else needs changing. Remember to bring `privacy.html`
-(and the SMS pages, if still needed) along, because the footer links to it.
+Copy the contents of this folder to the server's web folder, together with the three
+Twilio pages above. All links are relative, so nothing else needs changing.
