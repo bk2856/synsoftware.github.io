@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Text Message Sign-Up - Synergy Software Corp</title>
+<style>
+  body { font-family: -apple-system, Segoe UI, Roboto, Arial, sans-serif; color: #1f2937; line-height: 1.55; margin: 0; background: #f3f4f6; }
+  main { max-width: 30rem; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+  .card { background: #fff; border-radius: .75rem; box-shadow: 0 1px 4px rgba(0,0,0,.08); padding: 1.4rem; }
+  h1 { font-size: 1.35rem; margin: 0 0 .3rem; }
+  .sub { color: #6b7280; font-size: .9rem; margin-bottom: 1.2rem; }
+  label { display: block; font-weight: 600; font-size: .9rem; margin: .9rem 0 .3rem; }
+  input[type=text], input[type=tel], input[type=email] { width: 100%; box-sizing: border-box; border: 1px solid #d1d5db; border-radius: .5rem; padding: .65rem .7rem; font-size: 1rem; }
+  .consent { display: flex; gap: .6rem; align-items: flex-start; margin-top: 1.2rem; font-size: .85rem; background: #f9fafb; border: 1px solid #e5e7eb; border-radius: .5rem; padding: .75rem; }
+  .consent input { margin-top: .2rem; width: 1.1rem; height: 1.1rem; flex: none; }
+  button { margin-top: 1.2rem; width: 100%; background: #0369a1; color: #fff; border: 0; border-radius: .5rem; padding: .8rem; font-size: 1rem; font-weight: 600; }
+  button:disabled { background: #9ca3af; }
+  .note { font-size: .8rem; color: #6b7280; margin-top: 1rem; }
+  .done { display: none; background: #def7ec; color: #03543f; border-radius: .5rem; padding: .8rem; margin-top: 1rem; font-size: .9rem; }
+  a { color: #0369a1; }
+</style>
+</head>
+<body>
+<main>
+<div class="card">
+  <h1>Text message sign-up</h1>
+  <div class="sub">Synergy Software Corp &middot; sign-in codes and account notifications for members and guests of churches and non-profit organizations that use Synergy Software</div>
+
+  <form id="f" onsubmit="event.preventDefault(); document.getElementById('done').style.display='block';">
+    <label for="nm">Full name</label>
+    <input id="nm" type="text" autocomplete="name" required>
+
+    <label for="org">Your church or organization</label>
+    <input id="org" type="text" placeholder="e.g. St Peter Church" required>
+
+    <label for="ph">Mobile phone number</label>
+    <input id="ph" type="tel" autocomplete="tel" placeholder="(201) 555-0123" required>
+
+    <label for="em">E-mail (optional)</label>
+    <input id="em" type="email" autocomplete="email">
+
+    <div class="consent">
+      <input id="ok" type="checkbox" onchange="document.getElementById('go').disabled = !this.checked">
+      <label for="ok" style="font-weight:400; margin:0">
+        I agree to receive text messages from <strong>Synergy Software Corp</strong> on behalf of my organization: one-time sign-in codes and account notifications (giving statements, gift receipts, and confirmations of requests I submit). Message frequency varies. Message and data rates may apply. Reply <strong>STOP</strong> to opt out, <strong>HELP</strong> for help. Consent is not a condition of membership or of any purchase.
+        See the <a href="sms-terms.html">SMS Terms and Conditions</a> and <a href="privacy.html">Privacy Policy</a>.
+      </label>
+    </div>
+
+    <button id="go" type="submit" disabled>Sign up for text messages</button>
+  </form>
+
+  <div id="done" class="done">Thank you. A confirmation text will be sent: "Synergy Software: You are subscribed to sign-in codes and account notifications from your organization. Msg frequency varies. Msg &amp; data rates may apply. Reply HELP for help, STOP to opt out."</div>
+
+  <p class="note">The same form, with the same consent wording, is part of each organization's member sign-up page in
+    the Synergy Software member portal. Members may also give their mobile number to their organization's office on a
+    registration form carrying this wording. You can also text <strong>START</strong> to subscribe.
+    The box above is never pre-checked. No mobile information will be shared with third parties or affiliates for
+    marketing or promotional purposes.</p>
+</div>
+</main>
+</body>
+</html>
