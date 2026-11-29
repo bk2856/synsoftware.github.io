@@ -43,12 +43,13 @@
       <h1>One framework.<br>Many enterprise services.</h1>
       <p class="lead guess">Synergy Software builds ready-to-use business systems for membership organizations,
         plantations, co-operative societies and supply chains. Every one of them is built on
-        <strong>AUMscript</strong>, our methodology for describing enterprise processes once and running them anywhere.</p>
+        <strong>AUMscript</strong>, a methodology inspired by Sanskrit that describes any business
+        process the way Sanskrit describes any action: through its cases.</p>
       <div class="hero-actions">
         <a class="btn btn-primary" href="#services">Explore our services</a>
         <a class="btn btn-ghost" href="#aumscript">How AUMscript works</a>
       </div>
-      <p class="hero-note">Hosted in the United States (Northeast) and India.</p>
+      <p class="hero-note">New services are being put together now. Watch for their announcement.</p>
     </div>
 
     <!-- Simple picture of the platform: services on top, AUMscript underneath -->
@@ -71,37 +72,76 @@
 </section>
 
 <!-- ============================== AUMSCRIPT ============================== -->
-<!-- GUESS: aumscript.org could not be reached while this was written, so the four
-     points below are placeholders. Please replace them with the real description. -->
+<!-- GUESS: Synergy gave the direction (inspired by Sanskrit, follows its case system).
+     The way each case maps to a business process below is a first draft to check. -->
 <section class="section" id="aumscript">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">The foundation</span>
-      <h2>What is AUMscript?</h2>
-      <p class="guess">AUMscript is Synergy's methodology for modelling business processes. Instead of writing each
-        application from scratch, a process is described once and the framework provides the screens,
-        rules, records and reports around it.</p>
+      <h2>AUMscript: business processes with the grammar of Sanskrit</h2>
+      <p>AUMscript's structure is inspired by Sanskrit and follows its case system, the
+        <em>vibhakti</em>. <span class="guess">In Sanskrit, every action in a sentence is fully described by its
+        cases: who acts, on what, with what, for whom, from where, and when. AUMscript describes every
+        step of a business process the same way, so the same structure fits a church, a plantation or a freight company.</span></p>
     </div>
-    <div class="grid grid-4">
-      <div class="card guess">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 6h16M4 12h10M4 18h6"/></svg></div>
-        <h3>Describe the process</h3>
-        <p>Members, dues, harvests, shipments or invoices are defined as processes, not hand-coded programs.</p>
+
+    <div class="sentence guess" aria-label="Example of a process step described with cases">
+      <span><b>The treasurer</b><i>kartā</i></span>
+      <span><b>records a donation</b><i>karma</i></span>
+      <span><b>from a member</b><i>apādāna</i></span>
+      <span><b>through PayVia</b><i>karaṇa</i></span>
+      <span><b>for the building fund</b><i>sampradāna</i></span>
+      <span><b>on Sunday</b><i>adhikaraṇa</i></span>
+    </div>
+
+    <div class="grid grid-4 cases">
+      <div class="card case guess">
+        <span class="case-no">1</span>
+        <h3>Kartā <small>The doer</small></h3>
+        <p class="case-sk">Prathamā vibhakti</p>
+        <p>Who carries out the step: a member, treasurer, clerk or system.</p>
       </div>
-      <div class="card guess">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
-        <h3>Reuse everywhere</h3>
-        <p>The same building blocks serve a church, a rubber co-operative and a freight company.</p>
+      <div class="card case guess">
+        <span class="case-no">2</span>
+        <h3>Karma <small>The object</small></h3>
+        <p class="case-sk">Dvitīyā vibhakti</p>
+        <p>What the step acts on: a donation, invoice, shipment or milk delivery.</p>
       </div>
-      <div class="card guess">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2v20M2 12h20"/><circle cx="12" cy="12" r="9"/></svg></div>
-        <h3>Run in any region</h3>
-        <p>Services can be deployed in the US or India, close to the people who use them.</p>
+      <div class="card case guess">
+        <span class="case-no">3</span>
+        <h3>Karaṇa <small>The means</small></h3>
+        <p class="case-sk">Tṛtīyā vibhakti</p>
+        <p>What it is done with: a payment channel, form, device or service.</p>
       </div>
-      <div class="card guess">
-        <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></div>
-        <h3>Launch faster</h3>
-        <p>New services go live in weeks because most of the work is already done by the framework.</p>
+      <div class="card case guess">
+        <span class="case-no">4</span>
+        <h3>Sampradāna <small>The recipient</small></h3>
+        <p class="case-sk">Caturthī vibhakti</p>
+        <p>For whom or for what purpose: a fund, a customer, a society.</p>
+      </div>
+      <div class="card case guess">
+        <span class="case-no">5</span>
+        <h3>Apādāna <small>The source</small></h3>
+        <p class="case-sk">Pañcamī vibhakti</p>
+        <p>Where it comes from: a supplier, a member account, a warehouse.</p>
+      </div>
+      <div class="card case guess">
+        <span class="case-no">6</span>
+        <h3>Sambandha <small>The relation</small></h3>
+        <p class="case-sk">Ṣaṣṭhī vibhakti</p>
+        <p>What it belongs to: an organization, an estate, an order.</p>
+      </div>
+      <div class="card case guess">
+        <span class="case-no">7</span>
+        <h3>Adhikaraṇa <small>The setting</small></h3>
+        <p class="case-sk">Saptamī vibhakti</p>
+        <p>When and where: a date, a season, a branch, a period.</p>
+      </div>
+      <div class="card case guess">
+        <span class="case-no">8</span>
+        <h3>Sambodhana <small>The address</small></h3>
+        <p class="case-sk">Sambodhana vibhakti</p>
+        <p>Who is called on: notices, reminders and messages sent out.</p>
       </div>
     </div>
     <p style="text-align:center;margin-top:36px"><a class="btn btn-ghost" href="https://aumscript.org">Read more at aumscript.org →</a></p>
@@ -117,107 +157,94 @@
     </div>
     <div class="grid grid-3 steps">
       <div class="step guess"><h3>Model</h3><p>We map the organization's processes in AUMscript together with the people who run them.</p></div>
-      <div class="step guess"><h3>Assemble</h3><p>Shared modules for members, payments, billing and messaging are plugged in.</p></div>
-      <div class="step guess"><h3>Launch</h3><p>The service goes live on its own domain, hosted in the region that suits its users.</p></div>
+      <div class="step guess"><h3>Assemble</h3><p>Each case is filled in from shared building blocks for members, payments, billing and messaging.</p></div>
+      <div class="step guess"><h3>Launch</h3><p>The service goes live on its own domain, ready for the organizations that use it.</p></div>
     </div>
   </div>
 </section>
 
 <!-- ============================== SERVICES SHOWCASE ============================== -->
 <!-- To add a service: copy one <article class="card service"> block and change the text.
-     Tags: "live" = green, "soon" = amber, plain = grey. -->
+     When a service is ready, change "Coming soon" to <span class="tag live">Live</span>
+     and add a link: <a class="more" href="https://cobava.com">Visit cobava →</a> -->
 <section class="section" id="services">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Showcase</span>
       <h2>Services built on AUMscript</h2>
-      <p>Each service has its own website. These are rolling out first.</p>
+      <p>These systems are being put together now. Watch for their announcement.</p>
+      <p><a class="btn btn-primary" href="#contact">Notify me when they launch</a></p>
     </div>
 
     <div class="group-title"><h3>Organizations and communities</h3></div>
     <div class="grid grid-3">
       <article class="card service">
-        <div class="top"><h4>cobava</h4><span class="tag soon">Launching first</span></div>
+        <div class="top"><h4>cobava</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">cobava.com</span>
-        <p>Membership, dues, donations and messaging for churches, charities, social clubs and associations.</p>
-        <div class="tags"><span class="tag">US</span><span class="tag">India</span></div>
-        <a class="more" href="https://cobava.com">Visit cobava →</a>
+        <p>Charity, club and membership organizations</p>
       </article>
       <article class="card service">
         <div class="top"><h4>HillProduce</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">hillproduce.com</span>
-        <p class="guess">Estate management for plantations: workers, field operations, harvest and sales.</p>
-        <div class="tags"><span class="tag">India</span></div>
-        <a class="more" href="https://hillproduce.com">Visit HillProduce →</a>
+        <p>Estate management</p>
       </article>
       <article class="card service">
         <div class="top"><h4>Clarion Systems</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">clarionsystems.com</span>
-        <p class="guess">Software for co-operative societies, starting with milk and rubber societies: member supplies, payments and accounts.</p>
-        <div class="tags"><span class="tag">India</span></div>
-        <a class="more" href="https://clarionsystems.com">Visit Clarion Systems →</a>
+        <p>Milk and rubber co-operative societies</p>
       </article>
     </div>
 
     <div class="group-title"><h3>Supply chain suite</h3><span class="tag">Works together through ViaMain</span></div>
     <div class="grid grid-3">
       <article class="card service">
-        <div class="top"><h4>ViaMain</h4><span class="tag">ERPlite</span></div>
+        <div class="top"><h4>ViaMain</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">viamain.com</span>
-        <p>The full ERPlite proof of concept, covering a large share of enterprise processes in one place.</p>
-        <a class="more" href="https://viamain.com">Visit ViaMain →</a>
+        <p>ERPlite: the full proof of concept</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>PayVia</h4></div>
+        <div class="top"><h4>PayVia</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">payvia.com</span>
-        <p>Payments: collecting, paying and reconciling money across the suite.</p>
-        <a class="more" href="https://payvia.com">Visit PayVia →</a>
+        <p>Payments</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>ShipVia</h4></div>
+        <div class="top"><h4>ShipVia</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">shipvia.com</span>
-        <p class="guess">Freight and shipment management (FMS): bookings, tracking and carriers.</p>
-        <a class="more" href="https://shipvia.com">Visit ShipVia →</a>
+        <p>Freight</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>SourceVia</h4></div>
-        <span class="domain guess">sourcevia.com</span>
-        <p class="guess">Sourcing and purchasing: suppliers, quotes and purchase orders.</p>
-        <a class="more" href="https://sourcevia.com">Visit SourceVia →</a>
+        <div class="top"><h4>SourceVia</h4><span class="tag soon">Coming soon</span></div>
+        <span class="domain">sourcevia.com</span>
+        <p>Sourcing</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>BillVia</h4></div>
-        <span class="domain guess">billvia.com</span>
-        <p class="guess">Billing and invoicing for customers and members.</p>
-        <a class="more" href="https://billvia.com">Visit BillVia →</a>
+        <div class="top"><h4>BillVia</h4><span class="tag soon">Coming soon</span></div>
+        <span class="domain">billvia.com</span>
+        <p>Billing</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>TaxVia</h4></div>
+        <div class="top"><h4>TaxVia</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">taxvia.us</span>
-        <p class="guess">Tax calculation and filing support for US transactions.</p>
-        <a class="more" href="https://taxvia.us">Visit TaxVia →</a>
+        <p>Tax</p>
       </article>
     </div>
 
-    <div class="group-title"><h3>Enterprise process services</h3><span class="tag">At beanmall.com · details to come</span></div>
+    <div class="group-title"><h3>Enterprise process services</h3><span class="tag">At beanmall.com</span></div>
     <div class="grid grid-3">
       <article class="card service">
-        <div class="top"><h4>UserRequest (URS)</h4><span class="tag">Planned</span></div>
+        <div class="top"><h4>UserRequest</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">userrequest.com</span>
-        <p>Ticketing: requests, issues and service desk tracking.</p>
-        <a class="more" href="https://userrequest.com">Visit UserRequest →</a>
+        <p>Ticketing</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>InteractionEngine</h4><span class="tag">Planned</span></div>
+        <div class="top"><h4>InteractionEngine</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">interactionengine.com</span>
-        <p class="guess">Customer and member interactions: messages, campaigns and follow-ups.</p>
-        <a class="more" href="https://interactionengine.com">Visit InteractionEngine →</a>
+        <p>Interactions</p>
       </article>
       <article class="card service">
-        <div class="top"><h4>YieldEngine</h4><span class="tag">Planned</span></div>
+        <div class="top"><h4>YieldEngine</h4><span class="tag soon">Coming soon</span></div>
         <span class="domain">yieldengine.com</span>
-        <p class="guess">Pricing, capacity and yield analysis for operations.</p>
-        <a class="more" href="https://yieldengine.com">Visit YieldEngine →</a>
+        <p>Yield</p>
       </article>
     </div>
   </div>
@@ -247,13 +274,13 @@
     <div class="section-head">
       <span class="eyebrow">About us</span>
       <h2>Synergy Software Corp</h2>
-      <p class="guess">For more than 20 years Synergy has built business software for organizations in the
-        United States and India. AUMscript brings that experience together into one framework.</p>
+      <p class="guess">For more than 20 years Synergy has built business software. AUMscript brings that
+        experience together into one framework.</p>
     </div>
     <div class="stats">
       <div class="stat guess"><b>20+</b><span>years in business software</span></div>
       <div class="stat guess"><b>13</b><span>service sites</span></div>
-      <div class="stat"><b>2</b><span>hosting regions: US and India</span></div>
+      <div class="stat"><b>8</b><span>Sanskrit cases at its core</span></div>
       <div class="stat"><b>1</b><span>framework behind them all</span></div>
     </div>
   </div>
@@ -264,8 +291,10 @@
   <div class="container">
     <div class="section-head"><span class="eyebrow">Questions</span><h2>Frequently asked</h2></div>
     <div class="faq">
-      <details><summary>Where is my data hosted?</summary>
-        <p>Depending on the service, in the Northeast United States or in India. Ask us about a specific service.</p></details>
+      <details><summary>When will the services be available?</summary>
+        <p>They are being put together now. Watch this page for the announcement, or send us your email with the form below and we will let you know.</p></details>
+      <details class="guess"><summary>Why Sanskrit?</summary>
+        <p>Sanskrit grammar describes any action precisely through its eight cases. AUMscript borrows that structure, so every business process is described in one consistent way.</p></details>
       <details class="guess"><summary>Can a service be adapted to my organization?</summary>
         <p>Yes. Because services are built with AUMscript, processes can be adjusted without rewriting the application.</p></details>
       <details class="guess"><summary>Do you offer custom development?</summary>
@@ -301,6 +330,7 @@
         <label>Interested in
           <select name="topic">
             <option>General question</option>
+            <option>Notify me when services launch</option>
             <option>AUMscript framework</option>
             <option>cobava (membership organizations)</option>
             <option>HillProduce (estates)</option>
