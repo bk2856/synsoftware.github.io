@@ -7,7 +7,7 @@
  * To use it: set data-endpoint="contact/contact.php" on the <form> in index.html.
  * GitHub Pages cannot run PHP, so this file does nothing there.
  */
-$TO       = 'info@synsoftware.com';          // EDIT: who receives inquiries
+$TO       = 'bkuriakose@synsoftware.com';          // EDIT: who receives inquiries
 $CSV_FILE = __DIR__ . '/../../inquiries.csv'; // EDIT: a path outside the public folder
 $ALLOWED  = ['https://synsoftware.com', 'https://www.synsoftware.com']; // EDIT per site
 
