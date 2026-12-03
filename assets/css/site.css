@@ -131,6 +131,7 @@ p  { margin: 0 0 1em; }
        background: var(--bg-alt); color: var(--ink-soft); border: 1px solid var(--line); white-space: nowrap; }
 .tag.live { background: #ecfdf5; color: #047857; border-color: #a7f3d0; }
 .tag.soon { background: #fffbeb; color: #b45309; border-color: #fde68a; }
+.tag.beta { background: #eff6ff; color: #1d4ed8; border-color: #bfdbfe; }
 .tags { display: flex; gap: 6px; flex-wrap: wrap; }
 
 /* Callout band */
