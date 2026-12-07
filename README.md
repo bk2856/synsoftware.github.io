@@ -44,8 +44,8 @@ copied to all sites.
 A static site cannot store messages by itself, so the form hands them to
 something else. The `<form>` tag has two settings:
 
-- `data-email` — Synergy's address for inquiries. It is currently bkuriakose@synsoftware.com
-  (temporary). To change it later, search index.html and contact/contact.php for that
+- `data-email` — Synergy's address for inquiries. It is currently info@synsoftware.com (an alias of the admin mailbox)
+. To change it later, search index.html and contact/contact.php for that
   address and replace all 3 places.
 - `data-endpoint` — where the message is sent. Choose one:
 
